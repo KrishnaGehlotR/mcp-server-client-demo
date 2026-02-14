@@ -28,7 +28,7 @@ def perform_websearch(query: str) -> str:
         },
     ]
 
-    client = OpenAI(api_key=YOUR_API_KEY, base_url="https://api.perplexity.ai")
+    client = OpenAI(api_key=YOUR_API_KEY, base_url="")
 
     # chat completion without streaming
     response = client.chat.completions.create(
